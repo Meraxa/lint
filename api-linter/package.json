@@ -43,7 +43,7 @@
     "@stoplight/types": "^13.6.0",
     "commander": "^12.0.0",
     "handlebars": "^4.7.7",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^5.0.0",
     "jsonpath-plus": "^10.4.0",
     "underscore": "^1.13.1"
   },
